@@ -1,0 +1,1076 @@
+{
+  "passed": true,
+  "expected_pairs": 14,
+  "pairs_passed": 14,
+  "width_mm": 159.2,
+  "width_tolerance_pt": 0.4,
+  "per_edge_overlap_padding_pt": 0.12,
+  "matrix_exemptions": 0,
+  "sources_clean": true,
+  "files": [
+    {
+      "pdf": "figure_candidates/Fig1_variant_A.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 300.4724426269531,
+      "expected_height_mm": 106,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 12676,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 18792,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 173,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        300.472
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2503
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "0aa966b5fb698bb9345724ea2289b5b4351d72a4273636d7041739c2ae5afcdf",
+      "png_sha256": "3f8ce084fc5a2cd96c68245c49327a4dceeee5ca479ecf29aab6d04337deb5fb",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig1_variant_B.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 300.4724426269531,
+      "expected_height_mm": 106,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 12676,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 18792,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 173,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        300.472
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2503
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "65051873f0e4c4cf6d19a338607894e3b8d090731f39e22e88c758a58870fe05",
+      "png_sha256": "edb35b7e5a6f48a198b9f3cea5cf53e9a7b5e8d5d243b10df909e3825fcac2c1",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig1_variant_C.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 300.4724426269531,
+      "expected_height_mm": 106,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 12676,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 18792,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 173,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 119,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        300.472
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2503
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "105ed847867ea54fdffb1527ed28284d8a4c9818d8f56c5b83efb340502c6647",
+      "png_sha256": "f6db5fa92bacb0ff0773ebf5cd9390437444fc9708c7ce04e10de34507f2b0c2",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig2_variant_A.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 277.7952880859375,
+      "expected_height_mm": 98,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 9160,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17188,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 94,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        277.795
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2314
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "e41f5c39559b3a1b0a660282f939d68e87ee8af80dd083d4e675990087ad4472",
+      "png_sha256": "dc1995fea6ffc4d85817d92da94cb8ba4e75fb340d56b15668caccf0049944db",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig2_variant_B.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 277.7952880859375,
+      "expected_height_mm": 98,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 9160,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17188,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 94,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        277.795
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2314
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "1d8059e0cf4586d19e5f33d380e61307bc826872ebd74db8fbb279a3b4aeba2e",
+      "png_sha256": "4c7b63bdddba77ebf36e5b0b2191b2b51cd281237c2e64036da50f72f9e82e1b",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig2_variant_C.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 277.7952880859375,
+      "expected_height_mm": 98,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 9160,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17188,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 94,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 35,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        277.795
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2314
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "b566a94f3408d5f515c12cbe10c6377ca6c4d9942bb94a2780516624527f2e94",
+      "png_sha256": "7e1649d65e1dd03aa917e6575b582526318cbf0d35e48408f7cdd1f022f7c042",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig3_variant_A.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 249.44882202148438,
+      "expected_height_mm": 88,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 11888,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 15960,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 64,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        249.449
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2078
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "7518871e5b0a6d3c9ad87cf989b304c19b1619e0040187e541bc45eda820f6e7",
+      "png_sha256": "fc6083238b7865c6897ae62be4bfbd3e77b5cb2ffc7a26542a9c4439c0da9b86",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig3_variant_B.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 249.44882202148438,
+      "expected_height_mm": 88,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 11888,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 15552,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 69,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 42,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 42,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        249.449
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2078
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "f323fe950f11b74d426a9421325a9fa221c555e0e0e7b8bde427cb00715125fb",
+      "png_sha256": "ff181256203644e58918be93806ced273e42b903375cb8b708c123bc7295a7b5",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig3_variant_C.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 249.44882202148438,
+      "expected_height_mm": 88,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 11888,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 15960,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 64,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        249.449
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2078
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "76e75b161a395f9e431e377c84a948b975e022054bc680d2aec20d45ec34976d",
+      "png_sha256": "6e32007d7ede8adae29015e68bffb3caf4db02efffb925a70e85d82b0ac7953b",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig4_variant_A.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 272.1259765625,
+      "expected_height_mm": 96,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 14092,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17084,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 99,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        272.126
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2267
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "ab61685fd1a44d2f84b28a5f7b6c88558d3f53d108b885693e57331de068f7d6",
+      "png_sha256": "892309e8a86f5e31bb3e958f2eb213a2e6cd0f96a24013f9251d14a839b51688",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig4_variant_B.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 272.1259765625,
+      "expected_height_mm": 96,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 14092,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17084,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 99,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        272.126
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2267
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "f8abba88069544e3cbbeb5363b00185119b29d81a17bc756acb3c822444ae874",
+      "png_sha256": "5ca686a1e431c56dbe990e0f4f49db29efbf624e2e1a6c66d0a91f373a37570d",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figure_candidates/Fig4_variant_C.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 272.1259765625,
+      "expected_height_mm": 96,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 14092,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17084,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 99,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 41,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        272.126
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2267
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "8387d6222d0ed0c3922221bcc6fef5697ba6f80b1862ccc256ebe08d1ce1e7c1",
+      "png_sha256": "82c6f97df1b399e4559783861e83a37d9cb1d141449aae95581d2c8b9aef240a",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figures/FigS1_Fence_Hardening_and_Weather_Ablation.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 260.78741455078125,
+      "expected_height_mm": 92,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 8876,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 16888,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 84,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 40,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 40,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        260.787
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2173
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "74918e8bec93216119d467cf6c74242c0060369fdb187b3d0b763a28f029a42e",
+      "png_sha256": "d9cb1758278efe4763b8e3a132770894df557c774647b3bfeece5685fe97109d",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    },
+    {
+      "pdf": "figures/FigS2_Horizon_Correlations_and_Ruaha_Profiles.pdf",
+      "pages": 1,
+      "width_pt": 451.2756042480469,
+      "height_pt": 260.78741455078125,
+      "expected_height_mm": 92,
+      "image_xobjects": 0,
+      "inline_or_xobject_images": 0,
+      "fonts": [
+        {
+          "name": "EVICAO+DejaVuSans-Bold",
+          "bytes_embedded": 9500,
+          "truetype": true,
+          "subset": true
+        },
+        {
+          "name": "BMQQDV+DejaVuSans",
+          "bytes_embedded": 17872,
+          "truetype": true,
+          "subset": true
+        }
+      ],
+      "text_audits": {
+        "words": {
+          "count": 85,
+          "overlaps": [],
+          "clips": []
+        },
+        "spans": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        },
+        "painted_text": {
+          "count": 34,
+          "overlaps": [],
+          "clips": []
+        }
+      },
+      "overlaps": 0,
+      "clips": 0,
+      "pdfinfo_points": [
+        451.276,
+        260.787
+      ],
+      "pdfimages_count": 0,
+      "png": {
+        "mode": "RGB",
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "pixels": [
+          3760,
+          2173
+        ],
+        "format": "PNG"
+      },
+      "pdf_sha256": "21e3cd88fcf625b4295fa93a08b7ffc23b8aa9929d1c02048985c370d0a6c932",
+      "png_sha256": "4f9ef1dbf2e33c8562c22609ae76bd98dcb83db3f276cfd49646ea3206cede77",
+      "checks": {
+        "one_page": true,
+        "physical_size": true,
+        "pdfinfo_size": true,
+        "pure_vector": true,
+        "embedded_subset_truetype": true,
+        "text_present": true,
+        "no_overlaps": true,
+        "no_clips": true,
+        "rgb_png": true,
+        "png_dpi": true,
+        "png_size": true,
+        "clean_content": true
+      },
+      "passed": true
+    }
+  ]
+}

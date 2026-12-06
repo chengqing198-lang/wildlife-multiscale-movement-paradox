@@ -1,0 +1,51 @@
+﻿path,gate,condition_number,condition,status,observed_source,condition_source,path_status,formal_verdict
+C,P3,1,Use equal animal weight within park and equal park weight on matched support.,PARTIAL,已从每动物记录复算 NLL、ES，园等权汇总。其余端点缺少足够的动物级分解。,各园先作动物宏平均，跨园等权；相同时距以同一支持比较,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,2,Lock family representatives and the one-step selection rule inside folds. Evaluate an independent confirmatory panel.,FAIL,有按动物留出的园内结果。无整园外折、内折代表锁定记录或独立确认面板。,内折锁定家族代表与 L1 选取规则，未参与设计的独立确认面板,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,3,Use the fixed comparator and absolute differences for zero denominators. Require observed labels for outcome gates.,PASS,下列相对差均以指定对照为分母；无对应风险面积或干旱观测时标为不可估。,固定对照，零分母报告绝对差；无真实标签端点不计通过,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,4,Include at least three independent parks and two taxa.,PASS,7 个不同园区，注册表含 10 个不同类群标签；拆栏窗口另列。此为覆盖计数。,面板覆盖 ≥3 独立园，≥2 类群,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,5,F6 minus every eligible comparator: one-step NLL <= -0.01 nats.,FAIL,"可比园×对照差范围 [-2.6442, 0.22971]；0/7 园对全部可比对照达标。",F6 对每一可比对照 nll_1step 绝对差 ≤ -0.01,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,6,F6 vs every eligible comparator: ES24 relative change <= -10%.,FAIL,"可比园×对照差范围 [-0.23189, 0.27551]；0/7 园对全部可比对照达标。",F6 对每一可比对照 es24_m 相对差 ≤ -0.1,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,7,F6 vs every eligible comparator: W1 displacement at 24 h relative change <= -10%.,FAIL,"可比园×对照差范围 [-0.57807, 1.8438]；0/7 园对全部可比对照达标。",F6 对每一可比对照 w1_disp24_m 相对差 ≤ -0.1,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,8,F6 vs every eligible comparator: ES72 relative change <= -10%.,FAIL,"可比园×对照差范围 [-0.31667, 0.2072]；0/7 园对全部可比对照达标。",F6 对每一可比对照 es72_m 相对差 ≤ -0.1,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,9,F6 minus every eligible comparator: UD TV <= -0.03.,FAIL,"可比园×对照差范围 [-0.13059, 0.082635]；0/7 园对全部可比对照达标。",F6 对每一可比对照 ud_tv 绝对差 ≤ -0.03,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,10,Meet all Pareto improvements in the same parks and replicate across taxa.,FAIL,仅已测运动端点的交集即为 0/7 园。,同园同时满足全部 Pareto 改善并跨类群复现,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,11,Decrease true HEC Brier score by at least 0.02.,FAIL,不可估；HEC 审计比较风险分类器，缺 F6 配对轨迹风险图与调查面积。,真实 HEC Brier 绝对降低 ≥0.02,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,12,Reduce true HEC false-alarm area by at least 15%.,FAIL,不可估；HEC 审计比较风险分类器，缺 F6 配对轨迹风险图与调查面积。,真实 HEC 误报面积降低 ≥15%,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,13,Avoid increasing true HEC missed-event area.,FAIL,不可估；HEC 审计比较风险分类器，缺 F6 配对轨迹风险图与调查面积。,真实 HEC 漏报面积不增加,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,14,Reduce fence-holdout RMST error by at least 6 h.,FAIL,有事件窗 ES；缺有向穿越时间与 RMST。,拆栏留出 RMST 误差减少 ≥6 h,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,15,Reduce drought-holdout corridor TV by at least 0.03.,FAIL,不可估；缺干旱走廊留出。,干旱留出走廊 TV 减少 ≥0.03,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,16,Simultaneous intervals exclude zero for every improvement.,FAIL,无覆盖全部端点的配对动物块与同时区间。,所有改善的同时 CI 排除零,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,17,No significant harm on auxiliary metrics.,PARTIAL,有辅助指标的点估计，缺预注册辅助指标全组的同时区间。,辅助指标均无显著恶化,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,18,24 h survival >= 0.99 and at least as high as comparators.,PASS,最小值 1，逐运行对照差最小 0。,s24 ≥0.99 且不低于对照,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,19,72 h survival >= 0.99 and at least as high as comparators.,PASS,最小值 1，逐运行对照差最小 0。,s72 ≥0.99 且不低于对照,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,20,Maximum absolute ring-mass error <= 1e-6.,PASS,全运行最大 8.94069671631e-08。,逐环最大质量误差 ≤1e-06,FAIL,INSUFFICIENT_EVIDENCE
+C,P3,21,Full family support and comparable endpoints.,PARTIAL,逐模型逐园差收录在 JSON。TrajDiff 无规范化 L1；真实干预/风险端点无全家族共同支持。,完整家族支持与全端点可比性,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,1,Use equal animal weight within park and equal park weight on matched support.,PARTIAL,已从每动物记录复算 NLL、ES，园等权汇总。其余端点缺少足够的动物级分解。,各园先作动物宏平均，跨园等权；相同时距以同一支持比较,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,2,Lock family representatives and the one-step selection rule inside folds. Evaluate an independent confirmatory panel.,FAIL,有按动物留出的园内结果。无整园外折、内折代表锁定记录或独立确认面板。,内折锁定家族代表与 L1 选取规则，未参与设计的独立确认面板,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,3,Use the fixed comparator and absolute differences for zero denominators. Require observed labels for outcome gates.,PASS,下列相对差均以指定对照为分母；无对应风险面积或干旱观测时标为不可估。,固定对照，零分母报告绝对差；无真实标签端点不计通过,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,4,Include at least three independent parks and two taxa.,PASS,7 个不同园区，注册表含 10 个不同类群标签；拆栏窗口另列。此为覆盖计数。,面板覆盖 ≥3 独立园，≥2 类群,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,5,At least three model families share a horizon in each park.,PASS,剔除空模型后，每园 6 个有单步指标的冻结家族。,每园相同时距共享 ≥3 家族,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,6,One-step winner minus F1 NLL <= -0.01 nats.,PARTIAL,"园均筛查范围 [-0.2441, -0.0370]，达标 7/7（Gorongosa, South Africa, Alps, California, Serengeti, Etosha, Kruger）。",赢家 − F1 NLL ≤-0.01,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,7,Kendall tau for NLL and ES72 <= -1/3.,FAIL,"园均筛查范围 [-0.0238, 0.6190]，达标 0/7（无）。","τ(NLL, ES72) ≤ −1/3",FAIL,INSUFFICIENT_EVIDENCE
+B,P2,8,Negative Kendall tau for NLL vs W1 at 24 h or NLL vs TV at 72 h.,FAIL,"园均筛查范围 [-0.3571, 0.4286]，达标 1/7（Gorongosa）。","τ(NLL, W1_24) 或 τ(NLL, TV_72) <0",FAIL,INSUFFICIENT_EVIDENCE
+B,P2,9,One-step winner inflates ES24 by at least 10% vs F1.,FAIL,"园均筛查范围 [-0.2379, 0.0282]，达标 0/7（无）。",赢家对 F1 的 es24_m 恶化 ≥10%,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,10,One-step winner inflates ES72 by at least 10% vs F1.,FAIL,"园均筛查范围 [-0.1524, 0.0223]，达标 0/7（无）。",赢家对 F1 的 es72_m 恶化 ≥10%,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,11,One-step winner inflates W1 at 24 h by at least 15% vs F1.,FAIL,"园均筛查范围 [-0.4027, 0.9078]，达标 1/7（Gorongosa）。",赢家对 F1 的 w1_disp24_m 恶化 ≥15%,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,12,The same parks meet all reversal criteria.,FAIL,运行臂诊断交集 0/7；未锁定家族代表。,同一批园同时满足以上反转条件,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,13,One-step winner increases true HEC false-alarm area by at least 15% vs F1.,FAIL,不可估；空间/时间 Q90 误报率无面积单位，也未比较 L1 赢家与 F1。,真实标签园中 L1 赢家对 F1 的 HEC 误报面积恶化 ≥15%,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,14,Equal-park paired simultaneous lower interval bound for deterioration is positive.,FAIL,正式区间不可估；无内折锁定、独立确认园和全端点动物块。逐次 τ 区间不能替代。,跨园等权配对同时 CI 下界 >0（恶化）,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,15,Cross-park simultaneous upper interval bound for Kendall tau is negative.,FAIL,正式区间不可估；无内折锁定、独立确认园和全端点动物块。逐次 τ 区间不能替代。,跨园 τ 同时 CI 上界 <0,FAIL,INSUFFICIENT_EVIDENCE
+B,P2,16,P3 fails.,PASS,P3 的运动与真实事件主端点未达门禁。,P3 未通过,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,1,Use equal animal weight within park and equal park weight on matched support.,PARTIAL,已从每动物记录复算 NLL、ES，园等权汇总。其余端点缺少足够的动物级分解。,各园先作动物宏平均，跨园等权；相同时距以同一支持比较,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,2,Lock family representatives and the one-step selection rule inside folds. Evaluate an independent confirmatory panel.,FAIL,有按动物留出的园内结果。无整园外折、内折代表锁定记录或独立确认面板。,内折锁定家族代表与 L1 选取规则，未参与设计的独立确认面板,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,3,Use the fixed comparator and absolute differences for zero denominators. Require observed labels for outcome gates.,PASS,下列相对差均以指定对照为分母；无对应风险面积或干旱观测时标为不可估。,固定对照，零分母报告绝对差；无真实标签端点不计通过,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,4,WX1 minus WX0 mean NLL <= -0.01 in at least two independent parks.,FAIL,"0/7 园，范围 [-0.007958, 0.052654]。",预注册 WX1 对 WX0，≥2 个独立园平均 ΔNLL ≤-0.01,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,5,Simultaneous upper interval bound for NLL change is negative in those parks.,FAIL,无达到点门槛的园组，缺独立确认分析。,上述园的 ΔNLL 同时 CI 上界 <0,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,6,Simultaneous upper bound for relative deterioration in ES24 <= 5%.,PARTIAL,"相对点差范围 [-5.94%, +2.73%]；缺正式同时上界。",es24_m 相对恶化 CI 上界 ≤5%,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,7,Simultaneous upper bound for relative deterioration in ES72 <= 5%.,PARTIAL,"相对点差范围 [-3.69%, +1.61%]；缺正式同时上界。",es72_m 相对恶化 CI 上界 ≤5%,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,8,Simultaneous upper bound for relative deterioration in W1 at 24 h <= 5%.,PARTIAL,"相对点差范围 [-20.99%, +30.36%]；缺正式同时上界。",w1_disp24_m 相对恶化 CI 上界 ≤5%,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,9,Simultaneous upper bound for relative deterioration in W1 at 72 h <= 5%.,PARTIAL,"相对点差范围 [-11.73%, +5.71%]；缺正式同时上界。",w1_disp72_m 相对恶化 CI 上界 ≤5%,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,10,Simultaneous upper bound for relative deterioration in UD TV <= 5%.,PARTIAL,"相对点差范围 [-6.75%, +30.27%]；缺正式同时上界。",ud_tv 相对恶化 CI 上界 ≤5%,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,11,WX1 24 h survival >= 0.99.,PASS,全园全种子最小 1。,WX1 s24 ≥0.99,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,12,WX1 72 h survival >= 0.99.,PASS,全园全种子最小 1。,WX1 s72 ≥0.99,FAIL,INSUFFICIENT_EVIDENCE
+A,P1,13,Both P2 and P3 fail.,PASS,二者各有未满足的主端点。,P2 与 P3 均未通过,FAIL,INSUFFICIENT_EVIDENCE

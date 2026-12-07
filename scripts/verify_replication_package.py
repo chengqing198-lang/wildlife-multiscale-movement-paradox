@@ -55,6 +55,11 @@ def main() -> None:
     assert sum(int(r["runs_lost_24"]) for r in t1) == 18
     assert sum(int(r["runs_lost_72"]) for r in t1) == 21
 
+    with (REPO / "data" / "tableS8_open_manifold_physical_scope.csv").open(encoding="utf-8") as fh:
+        t8 = {r["model_id"]: r for r in csv.DictReader(fh)}
+    assert float(t8["M5_Manifold_RadialSafe"]["max_ring_mass_err"]) < 1e-15
+    assert abs(float(t8["M5_Manifold_RadialSafe"]["radial_ratio120"]) - 0.859067) < 1e-6
+
     # Verify CITATION.cff scalar license
     cff = yaml.safe_load((REPO / "CITATION.cff").read_text(encoding="utf-8"))
     assert cff["cff-version"] == "1.2.0" and cff["license"] == "MIT"

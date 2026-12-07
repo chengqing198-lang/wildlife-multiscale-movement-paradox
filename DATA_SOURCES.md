@@ -13,6 +13,8 @@ All telemetry cohorts, atmospheric reanalysis fields, and real-event conflict re
 | Kruger mixed ungulates | Buffalo, impala, kudu, wildebeest, zebra | 55,597 | 37 | 4 h | EPSG:32736 | `10.5061/dryad.rn8pk0pf4` |
 | Namibia human–elephant conflict | *Loxodonta africana* | 2,503 events / 9,990 bg | — | Event | — | `10.5281/zenodo.19561229` |
 | ERA5 hourly reanalysis | Weather covariates | Hourly UTC | — | 1 h | WGS84 | `10.1002/qj.3803` |
+| NOAA IBTrACS v04r01 (open-manifold boundary) | Tropical cyclones (6 basins) | 6 h synoptic | — | 6 h | Sphere | `10.25921/82ty-9e16` |
+| NOAA GDP hourly v2.01.1 (open-manifold boundary) | Ocean surface drifters (4 regions) | 6 h resampled | — | 6 h | Sphere | `10.25921/x46c-3620` |
 
 ## Visual Grammar Credits
 - Uncertainty dot-interval and grouped layout idioms draw on Rosenberg et al. (2025, *Nature Ecology & Evolution*, Zenodo `10.5281/zenodo.16731771`, CC-BY-SA-4.0).

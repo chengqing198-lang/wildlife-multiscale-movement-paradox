@@ -131,8 +131,8 @@ def test_negative_moe_boundaries() -> None:
 
 def test_references_and_citation_cff_and_figures() -> None:
     refs = json.loads((DATA / "reference_records.json").read_text(encoding="utf-8"))
-    assert len(refs) == 48
-    assert len({r["doi"] for r in refs}) == 48
+    assert len(refs) == 51
+    assert len({r["doi"] for r in refs}) == 51
     assert all(r["http_status"] == 200 for r in refs)
 
     cff = yaml.safe_load((REPO / "CITATION.cff").read_text(encoding="utf-8"))
@@ -151,3 +151,16 @@ def test_zero_forbidden_strings_in_repo() -> None:
         if path.is_file() and path.suffix.lower() in {".py", ".md", ".txt", ".json", ".csv", ".cff"}:
             txt = path.read_text(encoding="utf-8", errors="ignore")
             assert not FORBIDDEN_RE.search(txt), f"Forbidden term in {path}"
+
+
+def test_open_manifold_physical_scope_boundary() -> None:
+    rows = load_csv("tableS8_open_manifold_physical_scope.csv")
+    assert len(rows) == 8
+    by_id = {r["model_id"]: r for r in rows}
+    m5 = by_id["M5_Manifold_RadialSafe"]
+    m6 = by_id["M6_Manifold_RadialSafe_AngTemp"]
+    assert float(m5["max_ring_mass_err"]) < 1e-15
+    assert float(m5["saturation_frac"]) == 0.0
+    assert abs(float(m5["radial_ratio120"]) - 0.859067) < 1e-6
+    assert m5["es120_wtl_vs_M4"] == "3W/0T/7L"
+    assert m6["es120_wtl_vs_M4"] == "1W/0T/9L"

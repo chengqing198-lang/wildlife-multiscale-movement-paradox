@@ -1656,5 +1656,77 @@
     "registry": "DataCite",
     "verified_utc": "2026-12-06T03:06:04+00:00",
     "formatted_nature_ref": "Rosenberg, Y. et al. Human biomass movement exceeds the biomass movement of all land animals combined. Zenodo (2025). https://doi.org/10.5281/zenodo.16731771"
+  },
+  {
+    "authors_full": [
+      "Harder, Paula",
+      "Hernandez-Garcia, Alex",
+      "Ramesh, Venkatesh",
+      "Yang, Qidong",
+      "Sattegeri, Prasanna",
+      "Szwarcman, Daniela",
+      "Watson, Campbell",
+      "Rolnick, David"
+    ],
+    "year": 2022,
+    "title": "Hard-Constrained Deep Learning for Climate Downscaling",
+    "journal": "arXiv",
+    "volume": "",
+    "pages": "",
+    "doi": "10.48550/arXiv.2208.05424",
+    "url": "https://doi.org/10.48550/arXiv.2208.05424",
+    "authors_short": "Harder et al.",
+    "cite_key": "Harder2022",
+    "category": "Open-manifold boundary and projection prior art",
+    "http_status": 200,
+    "registry": "DataCite",
+    "verified_utc": "2026-12-07T15:08:10+00:00",
+    "formatted_nature_ref": "Harder, P. et al. Hard-Constrained Deep Learning for Climate Downscaling. arXiv (2022). https://doi.org/10.48550/arXiv.2208.05424"
+  },
+  {
+    "authors_full": [
+      "Knapp, Kenneth R.",
+      "Diamond, Howard J.",
+      "Kossin, James P.",
+      "Kruk, Michael C.",
+      "Schreck, Carl J."
+    ],
+    "year": 2019,
+    "title": "International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4",
+    "journal": "NOAA National Centers for Environmental Information",
+    "volume": "",
+    "pages": "",
+    "doi": "10.25921/82ty-9e16",
+    "url": "https://doi.org/10.25921/82ty-9e16",
+    "authors_short": "Knapp et al.",
+    "cite_key": "Knapp2019",
+    "category": "Open-manifold boundary data",
+    "http_status": 200,
+    "registry": "DataCite",
+    "verified_utc": "2026-12-07T15:08:10+00:00",
+    "formatted_nature_ref": "Knapp, K. R. et al. International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4. NOAA National Centers for Environmental Information (2019). https://doi.org/10.25921/82ty-9e16"
+  },
+  {
+    "authors_full": [
+      "Elipot, Shane",
+      "Sykulski, Adam",
+      "Lumpkin, Rick",
+      "Centurioni, Luca",
+      "Pazos, Mayra"
+    ],
+    "year": 2022,
+    "title": "Hourly location, current velocity, and temperature collected from Global Drifter Program drifters world-wide",
+    "journal": "NOAA National Centers for Environmental Information",
+    "volume": "",
+    "pages": "",
+    "doi": "10.25921/x46c-3620",
+    "url": "https://doi.org/10.25921/x46c-3620",
+    "authors_short": "Elipot et al.",
+    "cite_key": "Elipot2022",
+    "category": "Open-manifold boundary data",
+    "http_status": 200,
+    "registry": "DataCite",
+    "verified_utc": "2026-12-07T15:08:10+00:00",
+    "formatted_nature_ref": "Elipot, S. et al. Hourly location, current velocity, and temperature collected from Global Drifter Program drifters world-wide. NOAA National Centers for Environmental Information (2022). https://doi.org/10.25921/x46c-3620"
   }
 ]
